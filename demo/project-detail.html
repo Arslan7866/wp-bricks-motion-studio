@@ -1,191 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Villa Cologny — Case Study · Atelier Léman</title>
-  <meta name="description" content="Villa Cologny: a 480 m² limestone and smoked-oak lakeside residence in Geneva designed by Atelier Léman." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/atelier.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa Cologny Case Study — Atelier Léman · Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/motion-studio.css">
+  <link rel="stylesheet" href="assets/css/atelier.css">
 </head>
 <body>
-
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="wordmark" aria-label="Atelier Léman Home">
-        <span class="wordmark-primary">ATELIER LÉMAN</span>
-        <span class="wordmark-rule" aria-hidden="true"></span>
-        <span class="wordmark-city">GENÈVE</span>
+      <a href="index.html" class="brand-wordmark" aria-label="Atelier Léman Genève">
+        <span class="brand-name">ATELIER LÉMAN</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-city">GENÈVE</span>
       </a>
-      <div class="header-right">
-        <nav class="main-nav" aria-label="Primary Navigation">
-          <a href="projects.html" class="is-active" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
-          <a href="studio.html" class="" data-i18n-en="Studio" data-i18n-fr="Atelier">Studio</a>
-          <a href="index.html#expertise" data-i18n-en="Expertise" data-i18n-fr="Savoir-faire">Expertise</a>
-          <a href="studio.html#contact" data-i18n-en="Contact" data-i18n-fr="Contact">Contact</a>
-        </nav>
-        <div class="lang-switch" aria-label="Language Selector">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="" data-i18n-en="Home" data-i18n-fr="Accueil">Home</a>
+        <a href="projects.html" class="" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
+        <a href="project-detail.html" class="is-active" data-i18n-en="Villa Cologny" data-i18n-fr="Villa Cologny">Villa Cologny</a>
+        <a href="studio.html" class="" data-i18n-en="Studio" data-i18n-fr="Studio">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" class="is-active">EN</button>
           <button type="button" data-lang-btn="fr">FR</button>
-          <span aria-hidden="true">/</span>
-          <button type="button" class="is-active" data-lang-btn="en">EN</button>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-outline btn-sm" data-i18n-en="Commission" data-i18n-fr="Mandat">Commission</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="case-header">
-      <div class="container" data-bms-reveal>
-        <a href="projects.html" class="breadcrumb-link">← Selected Works / Residential</a>
-        <div class="case-header-grid">
-          <h1 class="case-title">Villa Cologny</h1>
-          <p class="case-summary">
-            A 480 m² limestone and brushed-oak lakeside residence calibrated to the shifting winter and summer light of Lake Geneva.
-          </p>
+    <!-- 07: DRAMATIC DARK CASE STUDY HERO -->
+    <section id="case-hero" style="padding: 20px 0 56px;">
+      <div class="container">
+        <div class="case-hero-wrap" data-bms-reveal>
+          <img src="assets/img/villa-cologny.jpg" alt="Villa Cologny cantilevered limestone facade at twilight">
+          <div class="case-hero-overlay">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <span class="pill-gold">Archive / Residential / Case Study 01</span>
+              <span class="bento-year">46.2189° N · 6.1834° E</span>
+            </div>
+            <div>
+              <span class="eyebrow">Minergie-P Eco · Private Lakeside Residence</span>
+              <h1 class="display-h1" style="margin: 12px 0 14px;">Villa <span class="accent-text">Cologny</span></h1>
+              <p class="lead-copy" style="max-width: 680px; color: var(--text-ivory);">A 640 m² cantilevered Jura limestone and hand-patinated bronze residence stepped into the Cologny hillside, choreographing uninterrupted twilight sightlines across Lake Geneva.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-fact-strip" data-bms-reveal>
+          <div class="fact-box">
+            <div class="k">Location</div>
+            <div class="v">Cologny, Genève</div>
+          </div>
+          <div class="fact-box">
+            <div class="k">Floor Area</div>
+            <div class="v">640 m² SIA</div>
+          </div>
+          <div class="fact-box">
+            <div class="k">Certification</div>
+            <div class="v">Minergie-P Eco</div>
+          </div>
+          <div class="fact-box">
+            <div class="k">Completion</div>
+            <div class="v">Autumn 2025</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section>
+    <!-- 08: INTERIOR DIPTYCH + TECHNICAL SPECIFICATION MATRIX -->
+    <section id="case-specs-gallery" class="section-block" style="padding: 64px 0 84px;">
       <div class="container">
-        <div class="case-hero-photo" data-bms-reveal>
-          <img src="assets/img/villa-cologny.jpg" alt="Villa Cologny exterior facade and landscaped terrace" data-bms-parallax-layer="0.10" />
-        </div>
+        <div class="case-content-grid">
+          <div data-bms-reveal>
+            <span class="eyebrow">02 / Architectural Narrative &amp; Interiors</span>
+            <h2 class="section-title" style="margin-bottom: 18px;">Monolithic mass balanced by weightless glass.</h2>
+            <p style="color: var(--text-secondary); margin: 0 0 16px;">Positioned along a 14-degree slope facing northwest toward the Jura mountains, Villa Cologny anchors its private sleeping quarters into a quiet thermal stone plinth while projecting a 7.4-meter post-tensioned living pavilion above the reflecting basin.</p>
+            <p style="color: var(--text-secondary); margin: 0;">Inside, honed Jura limestone floors meet kiln-smoked Swiss oak acoustic ceilings and concealed CuSn8 brushed bronze sliding mullions, reducing visual noise to pure proportion and natural twilight.</p>
 
-        <div class="case-body-grid">
-          <div class="case-narrative" data-bms-reveal data-bms-stagger-index="0">
-            <h2>Orientation, Mass &amp; Material Quietude</h2>
-            <p>
-              Set on a gently sloping plot above the left bank of Lake Geneva, Villa Cologny organizes its living volumes along a single horizontal limestone datum. Rather than competing with the Jura horizon, the primary elevation steps back into deep shadowed loggias that temper high summer sun while welcoming low winter light deep into the salon.
-            </p>
-            <p>
-              Every structural span was resolved with board-formed architectural concrete and load-bearing Jura stone piers, allowing the six-meter sliding glazing to disappear completely into concealed wall pockets. Inside, hand-troweled mineral lime plaster, brushed smoked oak cabinetry, and unlacquered bronze hardware establish a tactile warmth that evolves naturally over decades.
-            </p>
+            <div class="diptych-grid">
+              <figure class="diptych-item" style="margin: 0;">
+                <img src="assets/img/interior-salon.jpg" alt="Double-height main salon with limestone hearth">
+                <figcaption class="diptych-cap">FIG 01 · MAIN SALON — 3.8M CEILING &amp; ACOUSTIC OAK BAFFLES</figcaption>
+              </figure>
+              <figure class="diptych-item" style="margin: 0;">
+                <img src="assets/img/interior-detail.jpg" alt="Brushed bronze architectural joinery detail">
+                <figcaption class="diptych-cap">FIG 02 · CUSN8 BRONZE &amp; LIMESTONE JOINERY</figcaption>
+              </figure>
+            </div>
           </div>
 
-          <aside class="spec-table-wrap" data-bms-reveal data-bms-stagger-index="1">
-            <h3>Technical Specifications</h3>
+          <aside class="spec-matrix" data-bms-reveal>
+            <span class="eyebrow" style="margin-bottom: 8px;">Technical Dossier</span>
+            <h3>Specification Matrix</h3>
             <table class="spec-table">
               <tbody>
-                <tr>
-                  <th>Location</th>
-                  <td>Cologny, Canton of Geneva</td>
-                </tr>
-                <tr>
-                  <th>Typology</th>
-                  <td>Private Residence (New Build)</td>
-                </tr>
-                <tr>
-                  <th>Surface Area</th>
-                  <td>480 m² net floor area · 1,650 m² plot</td>
-                </tr>
-                <tr>
-                  <th>Completion</th>
-                  <td>Spring 2026</td>
-                </tr>
-                <tr>
-                  <th>Primary Materials</th>
-                  <td>Jura Limestone, Smoked Oak, Lime Plaster, Bronze</td>
-                </tr>
-                <tr>
-                  <th>Energy Standard</th>
-                  <td>Minergie-P Eco · Geothermal Heat Pump</td>
-                </tr>
-                <tr>
-                  <th>Bricks Dynamic Fields</th>
-                  <td>acf_project_specs · bms_editorial_spring</td>
-                </tr>
+                <tr><th>Typology</th><td>Single-Family Residence</td></tr>
+                <tr><th>Parcel Area</th><td>1,920 m² Lakeside Slope</td></tr>
+                <tr><th>Structural System</th><td>Post-Tensioned Recycled Concrete</td></tr>
+                <tr><th>Primary Facade</th><td>Honed Jura Limestone (40mm)</td></tr>
+                <tr><th>Glazing U-Value</th><td>Triple Low-Iron · 0.52 W/m²K</td></tr>
+                <tr><th>Energy System</th><td>Geothermal Borehole + 22 kWp BIPV</td></tr>
+                <tr><th>Acoustic Rating</th><td>SIA 181 Enhanced · 54 dB</td></tr>
+                <tr><th>Interior Joinery</th><td>Kiln-Smoked Swiss Oak &amp; CuSn8</td></tr>
+                <tr><th>Lighting Control</th><td>DALI-2 Circadian (2700K–4800K)</td></tr>
+                <tr><th>Bricks Data Layer</th><td>ACF / Dynamic Metric Tags</td></tr>
               </tbody>
             </table>
+            <div style="margin-top: 24px; display: flex; gap: 12px;">
+              <a href="studio.html#studio-inquiry" class="btn btn-gold btn-sm" style="flex: 1; justify-content: center;">Request Full Dossier</a>
+              <a href="projects.html" class="btn btn-outline btn-sm">Next Work →</a>
+            </div>
           </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="diptych-section">
-      <div class="container">
-        <div class="diptych-grid">
-          <figure class="diptych-figure" data-bms-reveal data-bms-stagger-index="0">
-            <div class="diptych-frame">
-              <img src="assets/img/interior-salon.jpg" alt="Villa Cologny main living salon with limestone hearth and oak joinery" />
-            </div>
-            <figcaption class="diptych-caption">01 — South Salon · Brushed Oak &amp; Mineral Lime Plaster</figcaption>
-          </figure>
-          <figure class="diptych-figure" data-bms-reveal data-bms-stagger-index="1">
-            <div class="diptych-frame">
-              <img src="assets/img/interior-detail.jpg" alt="Villa Cologny architectural passage and natural daylight study" />
-            </div>
-            <figcaption class="diptych-caption">02 — Gallery Passage · Diffused Clerestory Daylight</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="next-project-banner">
-      <div class="container">
-        <div class="next-project-inner" data-bms-reveal>
-          <div>
-            <p class="eyebrow eyebrow-accent">Next Residence</p>
-            <h2 class="next-project-title">Maison Mont-Blanc, Megève</h2>
-          </div>
-          <a href="projects.html" class="editorial-link" data-bms-magnetic="0.16">
-            <span>View Project</span>
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
         </div>
       </div>
     </section>
   </main>
 
-
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-cta-band" data-bms-reveal>
         <div>
-          <a href="index.html" class="wordmark">
-            <span class="wordmark-primary">ATELIER LÉMAN</span>
-            <span class="wordmark-rule" aria-hidden="true"></span>
-            <span class="wordmark-city">GENÈVE</span>
-          </a>
-          <p class="footer-note" data-i18n-en="Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps." data-i18n-fr="Architecture et architecture d’intérieur autour du lac Léman, d’Annecy et des Alpes franco-suisses.">
-            Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps.
-          </p>
+          <span class="eyebrow">Private &amp; Institutional Commissions</span>
+          <h2>Begin an architectural dialogue in Geneva or Annecy.</h2>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-gold">Start a Commission Brief →</a>
+      </div>
+      <div class="footer-grid">
         <div class="footer-col">
-          <h4>Geneva</h4>
-          <ul>
-            <li>Rue du Rhône 42</li>
-            <li>1204 Genève, Switzerland</li>
-            <li>+41 22 518 04 20</li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Annecy</h4>
-          <ul>
-            <li>14 Rue Royale</li>
-            <li>74000 Annecy, France</li>
-            <li>hello@atelier-leman.ch</li>
-          </ul>
+          <div class="brand-wordmark" style="margin-bottom: 14px;">
+            <span class="brand-name">ATELIER LÉMAN</span>
+            <span class="brand-sep" aria-hidden="true"></span>
+            <span class="brand-city">GENÈVE</span>
+          </div>
+          <p>Contemporary Swiss architecture, lakeside residences, boutique hospitality, and bespoke interior spaces across Lake Geneva and Haute-Savoie.</p>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Selected Works</a></li>
-            <li><a href="project-detail.html">Villa Cologny</a></li>
-            <li><a href="studio.html">Studio &amp; Contact</a></li>
-          </ul>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects Archive</a>
+          <a href="project-detail.html">Villa Cologny Case Study</a>
+          <a href="studio.html">Studio &amp; Commission</a>
+        </div>
+        <div class="footer-col">
+          <h4>Geneva Studio</h4>
+          <p>Rue de la Corraterie 18</p>
+          <p>1204 Genève, Switzerland</p>
+          <p>+41 22 518 04 20</p>
+        </div>
+        <div class="footer-col">
+          <h4>Annecy Studio</h4>
+          <p>Quai Eustache Chappuis 11</p>
+          <p>74000 Annecy, France</p>
+          <p>studio@atelier-leman.ch</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Atelier Léman SA — Architecture &amp; Interior Design</span>
-        <span>Geneva · Annecy · Thonon-les-Bains</span>
+        <span>© 2026 Atelier Léman SA · SIA / REG A Registered Practice</span>
+        <span>Built with WordPress, Bricks Builder &amp; Bricks Motion Studio (60 FPS GPU)</span>
       </div>
     </div>
   </footer>
-  <script src="../assets/js/motion-engine.js"></script>
-  <script src="assets/js/atelier.js"></script>
+
+  <script src="../assets/js/motion-engine.js" defer></script>
+  <script src="assets/js/atelier.js" defer></script>
 </body>
 </html>

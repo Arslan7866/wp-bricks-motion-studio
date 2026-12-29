@@ -1,10 +1,31 @@
 /**
- * Atelier Léman — Editorial Frontend Controller
- * Connects the commercial website directly to BricksMotionStudio (motion-engine.js)
- * for GPU-composited scroll reveals, subtle parallax framing, and magnetic editorial links.
+ * Atelier Léman — Dark Mode Editorial Frontend Controller
+ * Integrates BricksMotionStudio (motion-engine.js), interactive Material & Lighting
+ * Moodboard, FR/EN language switching, project archive filtering, and Commission Brief form.
  */
 (function () {
   'use strict';
+
+  const MATERIAL_SPECS = {
+    limestone: {
+      origin: 'Jura Quarry, Vaud',
+      density: '2,480 kg/m³',
+      finish: 'Honed Matte Cleft',
+      acoustic: 'NRC 0.22 · Thermal Mass'
+    },
+    oak: {
+      origin: 'Fribourg Forest, CH',
+      density: '710 kg/m³',
+      finish: 'Kiln-Smoked Brushed Oil',
+      acoustic: 'NRC 0.64 · Slatted Baffle'
+    },
+    bronze: {
+      origin: 'CuSn8 Architectural Alloy',
+      density: '8,800 kg/m³',
+      finish: 'Hand-Patinated Champagne',
+      acoustic: 'Bespoke Mullion & Joinery'
+    }
+  };
 
   function initMotion() {
     if (window.BricksMotionStudio && typeof window.BricksMotionStudio.MotionEngine === 'function') {
@@ -15,14 +36,12 @@
       window.__atelierMotionEngine = engine;
     }
 
-    // Ensure above-the-fold and in-viewport elements settle smoothly on first paint
     const reveals = Array.from(document.querySelectorAll('[data-bms-reveal]'));
     const vh = window.innerHeight || 900;
     reveals.forEach((el, idx) => {
       const rect = el.getBoundingClientRect();
-      if (rect.top < vh * 1.05) {
-        const delay = Math.min(idx * 55, 240);
-        setTimeout(() => el.classList.add('is-revealed'), delay);
+      if (rect.top < vh * 1.1) {
+        setTimeout(() => el.classList.add('is-revealed'), Math.min(idx * 45, 180));
       }
     });
 
@@ -36,16 +55,47 @@
             }
           });
         },
-        { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+        { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
       );
       reveals.forEach((el) => {
-        if (!el.classList.contains('is-revealed')) {
-          observer.observe(el);
-        }
+        if (!el.classList.contains('is-revealed')) observer.observe(el);
       });
     } else {
       reveals.forEach((el) => el.classList.add('is-revealed'));
     }
+  }
+
+  function initMoodboard() {
+    const stage = document.getElementById('moodboard-stage');
+    if (!stage) return;
+
+    const swatchBtns = Array.from(document.querySelectorAll('[data-swatch]'));
+    const lightBtns = Array.from(document.querySelectorAll('[data-light-btn]'));
+    const elOrigin = document.getElementById('spec-origin');
+    const elDensity = document.getElementById('spec-density');
+    const elFinish = document.getElementById('spec-finish');
+    const elAcoustic = document.getElementById('spec-acoustic');
+
+    swatchBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-swatch');
+        const spec = MATERIAL_SPECS[key];
+        if (!spec) return;
+        swatchBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        if (elOrigin) elOrigin.textContent = spec.origin;
+        if (elDensity) elDensity.textContent = spec.density;
+        if (elFinish) elFinish.textContent = spec.finish;
+        if (elAcoustic) elAcoustic.textContent = spec.acoustic;
+      });
+    });
+
+    lightBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-light-btn');
+        lightBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        stage.setAttribute('data-light', mode);
+      });
+    });
   }
 
   function initLanguageSwitch() {
@@ -59,17 +109,12 @@
       });
       document.querySelectorAll('[data-i18n-en]').forEach((el) => {
         const text = el.getAttribute(lang === 'fr' ? 'data-i18n-fr' : 'data-i18n-en');
-        if (text !== null) {
-          el.innerHTML = text;
-        }
+        if (text !== null) el.innerHTML = text;
       });
     };
 
     buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const lang = btn.getAttribute('data-lang-btn');
-        applyLang(lang);
-      });
+      btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang-btn')));
     });
   }
 
@@ -95,8 +140,7 @@
         });
 
         if (countEl) {
-          const padded = String(visible).padStart(2, '0');
-          countEl.textContent = padded + (visible === 1 ? ' Project' : ' Projects');
+          countEl.textContent = String(visible).padStart(2, '0') + (visible === 1 ? ' Project' : ' Projects');
         }
       });
     });
@@ -105,8 +149,17 @@
   function initInquiryForm() {
     const form = document.getElementById('studio-inquiry-form');
     const status = document.getElementById('inquiry-status');
-    if (!form || !status) return;
+    const typologyBtns = Array.from(document.querySelectorAll('[data-typology-btn]'));
+    const typologyInput = document.getElementById('inq-typology');
 
+    typologyBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        typologyBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        if (typologyInput) typologyInput.value = btn.getAttribute('data-typology-btn');
+      });
+    });
+
+    if (!form || !status) return;
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       const name = (form.querySelector('#inq-name')?.value || '').trim();
@@ -115,14 +168,14 @@
         status.textContent = 'Please enter your name and email address.';
         return;
       }
-      status.textContent =
-        'Thank you, ' + name + '. Your project inquiry has been logged for our Geneva studio.';
+      status.textContent = 'Commission brief logged for ' + name + ' — our Geneva principals will respond within 48 hours.';
       form.reset();
     });
   }
 
   document.addEventListener('DOMContentLoaded', () => {
     initMotion();
+    initMoodboard();
     initLanguageSwitch();
     initProjectFilters();
     initInquiryForm();

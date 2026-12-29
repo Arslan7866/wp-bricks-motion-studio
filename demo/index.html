@@ -1,236 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atelier Léman — Architecture & Interior Design · Geneva & Annecy</title>
-  <meta name="description" content="Swiss-French architecture and interior design studio shaping quiet residential, hospitality, and cultural spaces around Lake Geneva." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/atelier.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Léman — Architecture &amp; Interior Studio · Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/motion-studio.css">
+  <link rel="stylesheet" href="assets/css/atelier.css">
 </head>
 <body>
-
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="wordmark" aria-label="Atelier Léman Home">
-        <span class="wordmark-primary">ATELIER LÉMAN</span>
-        <span class="wordmark-rule" aria-hidden="true"></span>
-        <span class="wordmark-city">GENÈVE</span>
+      <a href="index.html" class="brand-wordmark" aria-label="Atelier Léman Genève">
+        <span class="brand-name">ATELIER LÉMAN</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-city">GENÈVE</span>
       </a>
-      <div class="header-right">
-        <nav class="main-nav" aria-label="Primary Navigation">
-          <a href="projects.html" class="" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
-          <a href="studio.html" class="" data-i18n-en="Studio" data-i18n-fr="Atelier">Studio</a>
-          <a href="index.html#expertise" data-i18n-en="Expertise" data-i18n-fr="Savoir-faire">Expertise</a>
-          <a href="studio.html#contact" data-i18n-en="Contact" data-i18n-fr="Contact">Contact</a>
-        </nav>
-        <div class="lang-switch" aria-label="Language Selector">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="is-active" data-i18n-en="Home" data-i18n-fr="Accueil">Home</a>
+        <a href="projects.html" class="" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
+        <a href="project-detail.html" class="" data-i18n-en="Villa Cologny" data-i18n-fr="Villa Cologny">Villa Cologny</a>
+        <a href="studio.html" class="" data-i18n-en="Studio" data-i18n-fr="Studio">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" class="is-active">EN</button>
           <button type="button" data-lang-btn="fr">FR</button>
-          <span aria-hidden="true">/</span>
-          <button type="button" class="is-active" data-lang-btn="en">EN</button>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-outline btn-sm" data-i18n-en="Commission" data-i18n-fr="Mandat">Commission</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="hero-section">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy" data-bms-reveal data-bms-stagger-index="0">
+    <!-- 01: ULTRA-MODERN DARK HERO -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div data-bms-reveal>
+          <span class="eyebrow">46°12'N 06°08'E · Lake Geneva Architecture</span>
+          <h1 class="display-h1" data-i18n-en="Architecture shaped by <span class='accent-text'>alpine light</span> &amp; stone." data-i18n-fr="Architecture façonnée par la <span class='accent-text'>lumière alpine</span> &amp; la pierre.">Architecture shaped by <span class="accent-text">alpine light</span> &amp; stone.</h1>
+          <p class="lead-copy" data-i18n-en="Atelier Léman designs monolithic lakeside residences, tactile hospitality spaces, and low-carbon Minergie-P Eco structures across Geneva, Montreux, and Haute-Savoie." data-i18n-fr="Atelier Léman conçoit des résidences lémaniques monolithiques, des lieux d'hospitalité tactiles et des ouvrages Minergie-P Eco à Genève, Montreux et en Haute-Savoie.">Atelier Léman designs monolithic lakeside residences, tactile hospitality spaces, and low-carbon Minergie-P Eco structures across Geneva, Montreux, and Haute-Savoie.</p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-gold" data-bms-magnetic>Explore Selected Works →</a>
+            <a href="studio.html#studio-inquiry" class="btn btn-outline">Private Commission</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <div class="metric-val">28<span>+</span></div>
+              <div class="metric-lbl">Built Commissions</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">100<span>%</span></div>
+              <div class="metric-lbl">Minergie-P Eco</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">14</div>
+              <div class="metric-lbl">SIA &amp; Swiss Awards</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-frame" data-bms-reveal data-bms-parallax="0.12">
+          <img src="assets/img/hero-villa.jpg" alt="Illuminated lakeside architectural villa overlooking Lake Geneva at dusk">
+          <div class="hero-float-badge">
             <div>
-              <p class="eyebrow eyebrow-accent">Geneva · Annecy · Thonon-les-Bains</p>
-              <h1 class="display-serif hero-headline" data-i18n-en="Quiet spaces shaped by <em>alpine light.</em>" data-i18n-fr="Des espaces calmes façonnés par la <em>lumière alpine.</em>">
-                Quiet spaces shaped by <em>alpine light.</em>
-              </h1>
-              <p class="hero-lead" data-i18n-en="Atelier Léman is an independent architecture and interior practice crafting lakeside residences, boutique hotels, and cultural pavilions rooted in Jura limestone, brushed oak, and measured proportion." data-i18n-fr="Atelier Léman est un bureau indépendant d’architecture et d’architecture d’intérieur concevant des résidences lémaniques, hôtels de caractère et pavillons culturels en pierre du Jura et chêne brossé.">
-                Atelier Léman is an independent architecture and interior practice crafting lakeside residences, boutique hotels, and cultural pavilions rooted in Jura limestone, brushed oak, and measured proportion.
-              </p>
-              <a href="projects.html" class="editorial-link" data-bms-magnetic="0.16">
-                <span data-i18n-en="Explore Selected Works" data-i18n-fr="Découvrir les projets">Explore Selected Works</span>
-                <span class="arrow" aria-hidden="true">→</span>
-              </a>
+              <div class="hero-float-title">Villa Cologny — Cantilevered Wing</div>
+              <div class="hero-float-meta">Cologny, Genève · 640 m² · Jura Limestone</div>
             </div>
-            <div class="hero-meta-row">
-              <span>Founded 2016 — SIA 102</span>
-              <span>Residential · Hospitality · Cultural</span>
-            </div>
-          </div>
-
-          <div data-bms-reveal data-bms-stagger-index="1">
-            <a href="project-detail.html" class="hero-media-frame" style="display:block;">
-              <img src="assets/img/hero-villa.jpg" alt="Villa Cologny architectural facade bathed in warm alpine sunlight" data-bms-parallax-layer="0.12" />
-            </a>
-            <div class="hero-media-caption">
-              <span>01 — Villa Cologny, Geneva</span>
-              <span>480 m² · Completed 2026</span>
-            </div>
+            <span class="hero-float-tag">2025 BUILT</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="practice-strip">
+    <!-- 02: EXTENDED ASYMMETRIC ARCHITECTURAL BENTO SHOWCASE -->
+    <section id="bento-showcase" class="section-block">
       <div class="container">
-        <div class="practice-grid">
-          <div class="practice-cell" data-bms-reveal data-bms-stagger-index="0">
-            <span class="practice-value">38 Completed Works</span>
-            <span class="practice-label">Lake Geneva &amp; Haute-Savoie</span>
-          </div>
-          <div class="practice-cell" data-bms-reveal data-bms-stagger-index="1">
-            <span class="practice-value">Minergie-P Eco</span>
-            <span class="practice-label">Low-carbon timber &amp; stone craft</span>
-          </div>
-          <div class="practice-cell" data-bms-reveal data-bms-stagger-index="2">
-            <span class="practice-value">Full SIA Mission</span>
-            <span class="practice-label">Concept through bespoke joinery</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="section-header" data-bms-reveal>
+        <div class="section-head" data-bms-reveal>
           <div>
-            <p class="eyebrow">Selected Works — 2024–2026</p>
-            <h2 class="section-title" data-i18n-en="Architecture anchored in site and material." data-i18n-fr="Une architecture ancrée dans le site et la matière.">
-              Architecture anchored in site and material.
-            </h2>
+            <span class="eyebrow">01 / Selected Works</span>
+            <h2 class="section-title">Asymmetric spatial commissions</h2>
           </div>
-          <a href="projects.html" class="editorial-link" data-bms-magnetic="0.14">
-            <span data-i18n-en="View All Archive" data-i18n-fr="Voir toutes les archives">View All Archive</span>
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
+          <a href="projects.html" class="btn btn-outline btn-sm">View All 06 Works →</a>
         </div>
 
-        <div class="featured-grid">
-          <a href="project-detail.html" class="project-card project-card--wide" data-bms-reveal data-bms-stagger-index="0">
-            <div class="project-media">
-              <img src="assets/img/villa-cologny.jpg" alt="Villa Cologny lakeside residence in Geneva" />
+        <div class="bento-grid">
+          <a href="project-detail.html" class="bento-card bento-span-7" data-bms-reveal>
+            <img src="assets/img/villa-cologny.jpg" alt="Villa Cologny limestone and bronze lakeside residence">
+            <div class="bento-overlay">
+              <div class="bento-top">
+                <span class="pill-gold">Residential · Flagship</span>
+                <span class="bento-year">2025 · 640 m²</span>
+              </div>
+              <div>
+                <h3 class="bento-title">Villa Cologny</h3>
+                <div class="bento-meta">COLOGNY, GENÈVE · JURA LIMESTONE &amp; BRUSHED BRONZE · EXPLORE CASE STUDY →</div>
+              </div>
             </div>
-            <div class="project-meta">
-              <h3 class="project-title">Villa Cologny</h3>
-              <span class="project-specs">Geneva · Residential · 480 m² · 2026</span>
-            </div>
-            <p class="project-desc">
-              Monolithic Jura limestone volumes framing uninterrupted southern views over Lake Geneva, with custom smoked-oak millwork throughout.
-            </p>
           </a>
 
-          <a href="projects.html" class="project-card project-card--tall" data-bms-reveal data-bms-stagger-index="1">
-            <div class="project-media">
-              <img src="assets/img/hotel-des-rives.jpg" alt="Hôtel des Rives warm stone and timber interior in Annecy" />
+          <a href="projects.html" class="bento-card bento-span-5" data-bms-reveal>
+            <img src="assets/img/hotel-des-rives.jpg" alt="Hôtel des Rives boutique lakefront hospitality">
+            <div class="bento-overlay">
+              <div class="bento-top">
+                <span class="pill-amber">Hospitality</span>
+                <span class="bento-year">2024 · 2,850 m²</span>
+              </div>
+              <div>
+                <h3 class="bento-title">Hôtel des Rives</h3>
+                <div class="bento-meta">MONTREUX, VAUD · 34 SUITES &amp; THERMAL SPA</div>
+              </div>
             </div>
-            <div class="project-meta">
-              <h3 class="project-title">Hôtel des Rives</h3>
-              <span class="project-specs">Annecy · Hospitality · 1,240 m² · 2025</span>
-            </div>
-            <p class="project-desc">
-              Eighteen lakeside suites reimagined with lime plaster walls, travertine hearths, and acoustic larch ceilings.
-            </p>
           </a>
 
-          <a href="projects.html" class="project-card project-card--full" data-bms-reveal data-bms-stagger-index="2">
-            <div class="project-media">
-              <img src="assets/img/pavillon-du-lac.jpg" alt="Pavillon du Lac cultural gallery in Thonon-les-Bains" />
+          <a href="projects.html" class="bento-card bento-span-4" data-bms-reveal>
+            <img src="assets/img/pavillon-du-lac.jpg" alt="Pavillon du Lac cultural gallery in Annecy">
+            <div class="bento-overlay">
+              <div class="bento-top">
+                <span class="pill-gold">Cultural</span>
+                <span class="bento-year">2024 · 410 m²</span>
+              </div>
+              <div>
+                <h3 class="bento-title">Pavillon du Lac</h3>
+                <div class="bento-meta">ANNECY · TIMBER &amp; GLASS GALLERY</div>
+              </div>
             </div>
+          </a>
+
+          <a href="projects.html" class="bento-card bento-span-4" data-bms-reveal>
+            <img src="assets/img/maison-mont-blanc.jpg" alt="Maison Mont-Blanc alpine sanctuary in Megève">
+            <div class="bento-overlay">
+              <div class="bento-top">
+                <span class="pill-gold">Residential</span>
+                <span class="bento-year">2023 · 520 m²</span>
+              </div>
+              <div>
+                <h3 class="bento-title">Maison Mont-Blanc</h3>
+                <div class="bento-meta">MEGÈVE · CHARRED LARCH &amp; GNEISS</div>
+              </div>
+            </div>
+          </a>
+
+          <div class="bento-card bento-span-4 bento-stat-card" data-bms-reveal>
             <div>
-              <p class="eyebrow eyebrow-accent">03 — Cultural</p>
-              <h3 class="project-title" style="font-size:2.2rem; margin:0.65rem 0 0.85rem;">Pavillon du Lac</h3>
-              <p class="project-specs" style="display:block; margin-bottom:1.1rem;">Thonon-les-Bains · 620 m² · 2025</p>
-              <p class="project-desc" style="margin-bottom:1.8rem;">
-                A cantilevered timber-and-glass exhibition pavilion set along the southern shore, calibrated for diffused northern gallery daylight and seasonal chamber concerts.
-              </p>
-              <span class="editorial-link">
-                <span>Read Archive Notes</span>
-                <span class="arrow" aria-hidden="true">→</span>
-              </span>
+              <span class="eyebrow">Engineering &amp; Craft</span>
+              <h3 class="bento-title" style="margin-top: 10px;">Precision Envelope &amp; Digital Twin</h3>
             </div>
-          </a>
+            <div class="stat-list">
+              <div class="stat-row">
+                <span>Envelope U-Value</span>
+                <strong>0.18 W/m²K</strong>
+              </div>
+              <div class="stat-row">
+                <span>Embodied Carbon</span>
+                <strong>-42% SIA</strong>
+              </div>
+              <div class="stat-row">
+                <span>Motion Engine</span>
+                <strong>60 FPS GPU</strong>
+              </div>
+            </div>
+            <a href="studio.html" class="archive-link" style="font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.1em;">DISCOVER STUDIO PRACTICE →</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="manifesto-band" id="expertise">
+    <!-- 03: INTERACTIVE MATERIAL & LIGHTING MOODBOARD + MANIFESTO -->
+    <section id="materials-studio" class="section-block">
       <div class="container">
-        <div class="manifesto-grid" data-bms-reveal>
-          <p class="eyebrow eyebrow-accent">Studio Manifesto</p>
-          <blockquote class="manifesto-quote">
-            “We draw buildings that age with dignity—where <em>stone, timber, and natural light</em> carry the quiet permanence of the alpine landscape.”
-          </blockquote>
+        <div class="section-head" data-bms-reveal>
+          <div>
+            <span class="eyebrow">02 / Materiality &amp; Light</span>
+            <h2 class="section-title">Interactive Material &amp; Lighting Moodboard</h2>
+          </div>
+          <span class="archive-count">Tactile Specification Studio</span>
         </div>
 
-        <div class="expertise-grid">
-          <div class="expertise-item" data-bms-reveal data-bms-stagger-index="0">
-            <p class="eyebrow eyebrow-accent">01</p>
-            <h3>Architecture</h3>
-            <p>New-build private residences, alpine chalets, and cultural pavilions from feasibility and site orientation through SIA 102 execution.</p>
+        <div class="moodboard-grid">
+          <div class="manifesto-panel" data-bms-reveal>
+            <div>
+              <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin: 0 0 12px; line-height: 1.2;">Raw alpine stone, smoked oak, and calibrated twilight.</h3>
+              <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">Every Atelier Léman interior is calibrated to shift gracefully from crisp alpine daylight to warm 2700K evening hospitality. Select a material and lighting temperature to inspect live architectural specs.</p>
+
+              <div class="swatch-selector" role="group" aria-label="Material Palette">
+                <button type="button" class="swatch-btn is-active" data-swatch="limestone">
+                  <span class="swatch-left">
+                    <span class="swatch-chip chip-limestone"></span>
+                    <span>
+                      <div class="swatch-name">Jura Limestone</div>
+                      <div class="swatch-sub">Honed cleft · High thermal mass</div>
+                    </span>
+                  </span>
+                  <span class="swatch-code">MAT-01</span>
+                </button>
+                <button type="button" class="swatch-btn" data-swatch="oak">
+                  <span class="swatch-left">
+                    <span class="swatch-chip chip-oak"></span>
+                    <span>
+                      <div class="swatch-name">Smoked Swiss Oak</div>
+                      <div class="swatch-sub">Kiln-fumed · Acoustic slatted wall</div>
+                    </span>
+                  </span>
+                  <span class="swatch-code">MAT-02</span>
+                </button>
+                <button type="button" class="swatch-btn" data-swatch="bronze">
+                  <span class="swatch-left">
+                    <span class="swatch-chip chip-bronze"></span>
+                    <span>
+                      <div class="swatch-name">Brushed Bronze</div>
+                      <div class="swatch-sub">Hand-patinated CuSn8 mullions</div>
+                    </span>
+                  </span>
+                  <span class="swatch-code">MAT-03</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lighting-bar">
+              <div class="lighting-label">Calibrated Lighting Scene</div>
+              <div class="lighting-pills">
+                <button type="button" class="light-pill is-active" data-light-btn="twilight">Twilight · 2700K</button>
+                <button type="button" class="light-pill" data-light-btn="noon">Alpine Noon · 4800K</button>
+                <button type="button" class="light-pill" data-light-btn="gallery">Gallery · 3200K</button>
+              </div>
+            </div>
           </div>
-          <div class="expertise-item" data-bms-reveal data-bms-stagger-index="1">
-            <p class="eyebrow eyebrow-accent">02</p>
-            <h3>Interior Architecture</h3>
-            <p>Spatial choreography, natural stone fabrication, bespoke cabinetry, and architectural lighting designed as one continuous volume.</p>
+
+          <div id="moodboard-stage" class="moodboard-stage" data-light="twilight" data-bms-reveal>
+            <div class="moodboard-photos">
+              <img src="assets/img/interior-salon.jpg" alt="Double-height minimalist salon with limestone hearth and oak ceiling">
+              <img src="assets/img/interior-detail.jpg" alt="Architectural joinery and brushed bronze lighting detail">
+            </div>
+            <div class="moodboard-spec-bar">
+              <div>
+                <div class="spec-cell-lbl">Material Origin</div>
+                <div id="spec-origin" class="spec-cell-val">Jura Quarry, Vaud</div>
+              </div>
+              <div>
+                <div class="spec-cell-lbl">Density</div>
+                <div id="spec-density" class="spec-cell-val gold">2,480 kg/m³</div>
+              </div>
+              <div>
+                <div class="spec-cell-lbl">Surface Finish</div>
+                <div id="spec-finish" class="spec-cell-val">Honed Matte Cleft</div>
+              </div>
+              <div>
+                <div class="spec-cell-lbl">Performance</div>
+                <div id="spec-acoustic" class="spec-cell-val">NRC 0.22 · Thermal</div>
+              </div>
+            </div>
           </div>
-          <div class="expertise-item" data-bms-reveal data-bms-stagger-index="2">
-            <p class="eyebrow eyebrow-accent">03</p>
-            <h3>Adaptive Reuse &amp; Craft</h3>
-            <p>Sensitive transformation of historic lakeside villas and heritage hospitality estates with Swiss craft workshops and local quarries.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: 4-STAGE ARCHITECTURAL PROCESS TIMELINE + SLEEK DARK FOOTER -->
+    <section id="process-footer" class="section-block" style="padding-bottom: 64px;">
+      <div class="container">
+        <div class="section-head" data-bms-reveal>
+          <div>
+            <span class="eyebrow">03 / Practice Methodology</span>
+            <h2 class="section-title">Four-stage Swiss SIA 102 delivery</h2>
           </div>
+          <span class="archive-count">Concept to Stewardship</span>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-bms-reveal>
+            <div class="process-step">STAGE 01</div>
+            <h3>Site &amp; Solar Study</h3>
+            <p>LiDAR parcel survey, Lake Geneva wind-exposure analysis, solar-path daylight simulation, and cantonal zoning feasibility.</p>
+            <div class="process-deliverable">Deliverable · Feasibility Dossier</div>
+          </article>
+
+          <article class="process-card" data-bms-reveal>
+            <div class="process-step">STAGE 02</div>
+            <h3>Spatial Prototyping</h3>
+            <p>1:50 timber massing models, full-scale stone &amp; bronze material mockups, and interactive BIM spatial walkthroughs.</p>
+            <div class="process-deliverable">Deliverable · Permit &amp; BIM Twin</div>
+          </article>
+
+          <article class="process-card" data-bms-reveal>
+            <div class="process-step">STAGE 03</div>
+            <h3>Technical Execution</h3>
+            <p>Millimeter-accurate SIA detailing, Minergie-P Eco thermal envelope engineering, and direct Swiss craftsman supervision.</p>
+            <div class="process-deliverable">Deliverable · Site Direction</div>
+          </article>
+
+          <article class="process-card" data-bms-reveal>
+            <div class="process-step">STAGE 04</div>
+            <h3>Handover &amp; Care</h3>
+            <p>Bespoke joinery commissioning, DALI circadian lighting calibration, and long-term architectural maintenance documentation.</p>
+            <div class="process-deliverable">Deliverable · Lifecycle Manual</div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-cta-band" data-bms-reveal>
         <div>
-          <a href="index.html" class="wordmark">
-            <span class="wordmark-primary">ATELIER LÉMAN</span>
-            <span class="wordmark-rule" aria-hidden="true"></span>
-            <span class="wordmark-city">GENÈVE</span>
-          </a>
-          <p class="footer-note" data-i18n-en="Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps." data-i18n-fr="Architecture et architecture d’intérieur autour du lac Léman, d’Annecy et des Alpes franco-suisses.">
-            Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps.
-          </p>
+          <span class="eyebrow">Private &amp; Institutional Commissions</span>
+          <h2>Begin an architectural dialogue in Geneva or Annecy.</h2>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-gold">Start a Commission Brief →</a>
+      </div>
+      <div class="footer-grid">
         <div class="footer-col">
-          <h4>Geneva</h4>
-          <ul>
-            <li>Rue du Rhône 42</li>
-            <li>1204 Genève, Switzerland</li>
-            <li>+41 22 518 04 20</li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Annecy</h4>
-          <ul>
-            <li>14 Rue Royale</li>
-            <li>74000 Annecy, France</li>
-            <li>hello@atelier-leman.ch</li>
-          </ul>
+          <div class="brand-wordmark" style="margin-bottom: 14px;">
+            <span class="brand-name">ATELIER LÉMAN</span>
+            <span class="brand-sep" aria-hidden="true"></span>
+            <span class="brand-city">GENÈVE</span>
+          </div>
+          <p>Contemporary Swiss architecture, lakeside residences, boutique hospitality, and bespoke interior spaces across Lake Geneva and Haute-Savoie.</p>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Selected Works</a></li>
-            <li><a href="project-detail.html">Villa Cologny</a></li>
-            <li><a href="studio.html">Studio &amp; Contact</a></li>
-          </ul>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects Archive</a>
+          <a href="project-detail.html">Villa Cologny Case Study</a>
+          <a href="studio.html">Studio &amp; Commission</a>
+        </div>
+        <div class="footer-col">
+          <h4>Geneva Studio</h4>
+          <p>Rue de la Corraterie 18</p>
+          <p>1204 Genève, Switzerland</p>
+          <p>+41 22 518 04 20</p>
+        </div>
+        <div class="footer-col">
+          <h4>Annecy Studio</h4>
+          <p>Quai Eustache Chappuis 11</p>
+          <p>74000 Annecy, France</p>
+          <p>studio@atelier-leman.ch</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Atelier Léman SA — Architecture &amp; Interior Design</span>
-        <span>Geneva · Annecy · Thonon-les-Bains</span>
+        <span>© 2026 Atelier Léman SA · SIA / REG A Registered Practice</span>
+        <span>Built with WordPress, Bricks Builder &amp; Bricks Motion Studio (60 FPS GPU)</span>
       </div>
     </div>
   </footer>
-  <script src="../assets/js/motion-engine.js"></script>
-  <script src="assets/js/atelier.js"></script>
+
+  <script src="../assets/js/motion-engine.js" defer></script>
+  <script src="assets/js/atelier.js" defer></script>
 </body>
 </html>

@@ -1,217 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio & Contact — Atelier Léman · Geneva & Annecy</title>
-  <meta name="description" content="Meet Atelier Léman: our architectural philosophy, Geneva and Annecy offices, selected press, and project inquiries." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/atelier.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio &amp; Commission — Atelier Léman · Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/motion-studio.css">
+  <link rel="stylesheet" href="assets/css/atelier.css">
 </head>
 <body>
-
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="wordmark" aria-label="Atelier Léman Home">
-        <span class="wordmark-primary">ATELIER LÉMAN</span>
-        <span class="wordmark-rule" aria-hidden="true"></span>
-        <span class="wordmark-city">GENÈVE</span>
+      <a href="index.html" class="brand-wordmark" aria-label="Atelier Léman Genève">
+        <span class="brand-name">ATELIER LÉMAN</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-city">GENÈVE</span>
       </a>
-      <div class="header-right">
-        <nav class="main-nav" aria-label="Primary Navigation">
-          <a href="projects.html" class="" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
-          <a href="studio.html" class="is-active" data-i18n-en="Studio" data-i18n-fr="Atelier">Studio</a>
-          <a href="index.html#expertise" data-i18n-en="Expertise" data-i18n-fr="Savoir-faire">Expertise</a>
-          <a href="studio.html#contact" data-i18n-en="Contact" data-i18n-fr="Contact">Contact</a>
-        </nav>
-        <div class="lang-switch" aria-label="Language Selector">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="" data-i18n-en="Home" data-i18n-fr="Accueil">Home</a>
+        <a href="projects.html" class="" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
+        <a href="project-detail.html" class="" data-i18n-en="Villa Cologny" data-i18n-fr="Villa Cologny">Villa Cologny</a>
+        <a href="studio.html" class="is-active" data-i18n-en="Studio" data-i18n-fr="Studio">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" class="is-active">EN</button>
           <button type="button" data-lang-btn="fr">FR</button>
-          <span aria-hidden="true">/</span>
-          <button type="button" class="is-active" data-lang-btn="en">EN</button>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-outline btn-sm" data-i18n-en="Commission" data-i18n-fr="Mandat">Commission</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="studio-hero">
+    <!-- 09: STUDIO PHILOSOPHY, AWARDS & GENEVA / ANNECY OFFICES -->
+    <section id="studio-practice" style="padding: 48px 0 72px;">
       <div class="container">
         <div class="studio-hero-grid">
-          <div data-bms-reveal data-bms-stagger-index="0">
-            <p class="eyebrow eyebrow-accent">The Practice</p>
-            <h1 class="page-title" style="margin-bottom:1.4rem;">Architecture as <em>quiet permanence.</em></h1>
-            <p class="hero-lead" style="margin-bottom:1.2rem;">
-              Founded in Geneva in 2016, Atelier Léman operates between Switzerland and Haute-Savoie as a focused twelve-person studio of architects, interior designers, and construction directors.
-            </p>
-            <p class="hero-lead" style="margin-bottom:0;">
-              We take on a deliberately limited number of residential, hospitality, and cultural commissions each year so every drawing, stone joint, and site decision receives partner-level stewardship.
-            </p>
+          <div data-bms-reveal>
+            <span class="eyebrow">01 / The Practice</span>
+            <h1 class="display-h1" style="margin-bottom: 18px;">Swiss rigor, <span class="accent-text">tactile</span> permanence.</h1>
+            <p class="lead-copy" style="margin-bottom: 18px;">Founded in Geneva in 2016, Atelier Léman operates as an independent architectural and interior practice dedicated to low-carbon residential, boutique hospitality, and cultural buildings around Lake Geneva.</p>
+            <p style="font-size: 0.94rem; color: var(--text-secondary); margin: 0;">We accept a limited number of commissions each year so our principals remain directly involved from initial topographic study through bespoke joinery handover.</p>
           </div>
-          <div class="studio-photo-frame" data-bms-reveal data-bms-stagger-index="1">
-            <img src="assets/img/studio-atelier.jpg" alt="Atelier Léman architectural studio workspace in Geneva" />
+          <div class="studio-photo-frame" data-bms-reveal>
+            <img src="assets/img/studio-atelier.jpg" alt="Atelier Léman architectural design studio in Geneva">
+          </div>
+        </div>
+
+        <div class="awards-strip" data-bms-reveal>
+          <div class="award-card">
+            <div class="award-year">2025 · SHORTLIST</div>
+            <div class="award-title">Swiss Architectural Award</div>
+            <div class="award-sub">Villa Cologny · Lakeside Residence</div>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2024 · WINNER</div>
+            <div class="award-title">SIA Genève Distinction</div>
+            <div class="award-sub">Low-Carbon Minergie-P Envelope</div>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2024 · FEATURED</div>
+            <div class="award-title">Wallpaper* Directory</div>
+            <div class="award-sub">Emerging European Practices</div>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2023 · NOMINEE</div>
+            <div class="award-title">ArchDaily Building of Year</div>
+            <div class="award-sub">Pavillon du Lac · Cultural</div>
+          </div>
+        </div>
+
+        <div class="offices-grid" data-bms-reveal>
+          <div class="office-card">
+            <div>
+              <span class="eyebrow">Headquarters · Switzerland</span>
+              <h3>Geneva Studio</h3>
+              <p>Rue de la Corraterie 18, 1204 Genève<br>+41 22 518 04 20 · geneve@atelier-leman.ch</p>
+            </div>
+            <span class="office-coords">46.2044° N · 6.1432° E</span>
+          </div>
+          <div class="office-card">
+            <div>
+              <span class="eyebrow">Alpine Atelier · France</span>
+              <h3>Annecy Studio</h3>
+              <p>Quai Eustache Chappuis 11, 74000 Annecy<br>+33 4 50 19 28 40 · annecy@atelier-leman.ch</p>
+            </div>
+            <span class="office-coords">45.8992° N · 6.1294° E</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-block">
-      <div class="container">
-        <div class="offices-grid" style="margin-bottom: 4.5rem;">
-          <div class="office-card" data-bms-reveal data-bms-stagger-index="0">
-            <p class="eyebrow eyebrow-accent">Switzerland</p>
-            <h3>Geneva Studio</h3>
-            <p>
-              Rue du Rhône 42, 1204 Genève<br />
-              +41 22 518 04 20 · geneva@atelier-leman.ch<br />
-              Monday – Friday, 08:30 – 18:30 CET
-            </p>
-          </div>
-          <div class="office-card" data-bms-reveal data-bms-stagger-index="1">
-            <p class="eyebrow eyebrow-accent">France</p>
-            <h3>Annecy Studio</h3>
-            <p>
-              14 Rue Royale, 74000 Annecy<br />
-              +33 4 50 19 28 40 · annecy@atelier-leman.ch<br />
-              By appointment · Haute-Savoie &amp; Chablais
-            </p>
-          </div>
-        </div>
-
-        <div data-bms-reveal>
-          <p class="eyebrow" style="margin-bottom: 1.2rem;">Selected Press &amp; Recognition</p>
-          <div class="press-list">
-            <div class="press-row">
-              <span class="press-year">2026</span>
-              <span class="press-title">Villa Cologny — Shortlisted, Residential Architecture</span>
-              <span class="press-pub">ArchDaily Building of the Year</span>
-            </div>
-            <div class="press-row">
-              <span class="press-year">2025</span>
-              <span class="press-title">Hôtel des Rives — Adaptive Hospitality Citation</span>
-              <span class="press-pub">Swiss Arc Award</span>
-            </div>
-            <div class="press-row">
-              <span class="press-year">2025</span>
-              <span class="press-title">Emerging Alpine Practices — Material Monograph</span>
-              <span class="press-pub">Wallpaper* Directory</span>
-            </div>
-            <div class="press-row">
-              <span class="press-year">2024</span>
-              <span class="press-title">Maison Mont-Blanc — Timber &amp; Stone Feature</span>
-              <span class="press-pub">AD France</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="contact" style="background: var(--bg-stone);">
+    <!-- 10: INTERACTIVE COMMISSION BRIEF & CONTACT SECTION -->
+    <section id="studio-inquiry" class="section-block" style="padding: 72px 0 88px;">
       <div class="container">
         <div class="inquiry-grid">
-          <div data-bms-reveal data-bms-stagger-index="0">
-            <p class="eyebrow eyebrow-accent">New Commissions</p>
-            <h2 class="section-title" style="margin-bottom:1.1rem;">Project Inquiry</h2>
-            <p class="hero-lead" style="margin-bottom:0;">
-              Share a brief overview of your site, program, and anticipated timeline. A partner will respond directly within two business days.
-            </p>
+          <div data-bms-reveal>
+            <span class="eyebrow">02 / Private Commission Brief</span>
+            <h2 class="section-title" style="margin-bottom: 18px;">Discuss a site or upcoming project.</h2>
+            <p style="color: var(--text-secondary); margin: 0 0 28px;">Share your parcel location, target surface area, and architectural ambitions. Our principals review every brief directly and reply within 48 hours with a proposed feasibility outline.</p>
+
+            <div class="bento-card bento-stat-card" style="padding: 24px;">
+              <div class="stat-list" style="margin: 0;">
+                <div class="stat-row">
+                  <span>Typical Commission</span>
+                  <strong>CHF 1.5M – 12M+</strong>
+                </div>
+                <div class="stat-row">
+                  <span>2026 / 2027 Intake</span>
+                  <strong>03 Open Slots</strong>
+                </div>
+                <div class="stat-row" style="border-bottom: none; padding-bottom: 0;">
+                  <span>Direct Principal Line</span>
+                  <strong>+41 22 518 04 20</strong>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <form class="inquiry-form" id="studio-inquiry-form" novalidate data-bms-reveal data-bms-stagger-index="1">
-            <div class="form-field">
-              <label for="inq-name">Full Name</label>
-              <input type="text" id="inq-name" name="name" placeholder="Claire Laurent" required />
-            </div>
-            <div class="form-field">
-              <label for="inq-email">Email Address</label>
-              <input type="email" id="inq-email" name="email" placeholder="claire@domain.ch" required />
-            </div>
-            <div class="form-field">
-              <label for="inq-type">Project Type</label>
-              <select id="inq-type" name="type">
-                <option value="residence">Private Residence (New Build)</option>
-                <option value="renovation">Lakeside Villa Renovation</option>
-                <option value="hospitality">Boutique Hospitality</option>
-                <option value="cultural">Cultural / Exhibition Space</option>
-              </select>
-            </div>
-            <div class="form-field">
-              <label for="inq-location">Site Location</label>
-              <input type="text" id="inq-location" name="location" placeholder="Geneva, Annecy, Vaud..." />
-            </div>
-            <div class="form-field form-field--full">
-              <label for="inq-budget">Estimated Construction Budget</label>
-              <select id="inq-budget" name="budget">
-                <option value="1m-2.5m">CHF / € 1.0M – 2.5M</option>
-                <option value="2.5m-5m">CHF / € 2.5M – 5.0M</option>
-                <option value="5m+">CHF / € 5.0M+</option>
-              </select>
-            </div>
-            <div class="form-field form-field--full">
-              <label for="inq-message">Project Brief</label>
-              <textarea id="inq-message" name="message" placeholder="Tell us about the plot, approximate surface area, and target schedule..."></textarea>
-            </div>
-            <div class="form-actions">
-              <button type="submit" class="btn-editorial" data-bms-magnetic="0.14">
-                <span>Send Inquiry</span>
-                <span aria-hidden="true">→</span>
-              </button>
-              <span class="form-status" id="inquiry-status" role="status" aria-live="polite"></span>
-            </div>
-          </form>
+          <div class="inquiry-form-card" data-bms-reveal>
+            <form id="studio-inquiry-form" novalidate>
+              <input type="hidden" id="inq-typology" name="typology" value="Private Residence">
+              <div style="font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);">Select Project Typology</div>
+              <div class="typology-pills" role="group" aria-label="Project Typology">
+                <button type="button" class="typology-pill is-active" data-typology-btn="Private Residence">Private Residence</button>
+                <button type="button" class="typology-pill" data-typology-btn="Hospitality">Hospitality</button>
+                <button type="button" class="typology-pill" data-typology-btn="Cultural">Cultural</button>
+                <button type="button" class="typology-pill" data-typology-btn="Interior Architecture">Interior Architecture</button>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="inq-name">Full Name</label>
+                  <input id="inq-name" type="text" placeholder="Laurent Delacroix" required>
+                </div>
+                <div class="field-group">
+                  <label for="inq-email">Email Address</label>
+                  <input id="inq-email" type="email" placeholder="laurent@domain.ch" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="inq-location">Site Location</label>
+                  <input id="inq-location" type="text" placeholder="Cologny / Montreux / Annecy">
+                </div>
+                <div class="field-group">
+                  <label for="inq-surface">Estimated Surface (m²)</label>
+                  <input id="inq-surface" type="text" placeholder="450 – 800 m²">
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="inq-brief">Architectural Brief &amp; Timeline</label>
+                <textarea id="inq-brief" rows="4" placeholder="Describe the site topography, desired spatial program, sustainability goals, and target schedule..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center;">Submit Private Commission Brief →</button>
+              <div id="inquiry-status" class="inquiry-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-cta-band" data-bms-reveal>
         <div>
-          <a href="index.html" class="wordmark">
-            <span class="wordmark-primary">ATELIER LÉMAN</span>
-            <span class="wordmark-rule" aria-hidden="true"></span>
-            <span class="wordmark-city">GENÈVE</span>
-          </a>
-          <p class="footer-note" data-i18n-en="Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps." data-i18n-fr="Architecture et architecture d’intérieur autour du lac Léman, d’Annecy et des Alpes franco-suisses.">
-            Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps.
-          </p>
+          <span class="eyebrow">Private &amp; Institutional Commissions</span>
+          <h2>Begin an architectural dialogue in Geneva or Annecy.</h2>
         </div>
+        <a href="studio.html#studio-inquiry" class="btn btn-gold">Start a Commission Brief →</a>
+      </div>
+      <div class="footer-grid">
         <div class="footer-col">
-          <h4>Geneva</h4>
-          <ul>
-            <li>Rue du Rhône 42</li>
-            <li>1204 Genève, Switzerland</li>
-            <li>+41 22 518 04 20</li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Annecy</h4>
-          <ul>
-            <li>14 Rue Royale</li>
-            <li>74000 Annecy, France</li>
-            <li>hello@atelier-leman.ch</li>
-          </ul>
+          <div class="brand-wordmark" style="margin-bottom: 14px;">
+            <span class="brand-name">ATELIER LÉMAN</span>
+            <span class="brand-sep" aria-hidden="true"></span>
+            <span class="brand-city">GENÈVE</span>
+          </div>
+          <p>Contemporary Swiss architecture, lakeside residences, boutique hospitality, and bespoke interior spaces across Lake Geneva and Haute-Savoie.</p>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Selected Works</a></li>
-            <li><a href="project-detail.html">Villa Cologny</a></li>
-            <li><a href="studio.html">Studio &amp; Contact</a></li>
-          </ul>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects Archive</a>
+          <a href="project-detail.html">Villa Cologny Case Study</a>
+          <a href="studio.html">Studio &amp; Commission</a>
+        </div>
+        <div class="footer-col">
+          <h4>Geneva Studio</h4>
+          <p>Rue de la Corraterie 18</p>
+          <p>1204 Genève, Switzerland</p>
+          <p>+41 22 518 04 20</p>
+        </div>
+        <div class="footer-col">
+          <h4>Annecy Studio</h4>
+          <p>Quai Eustache Chappuis 11</p>
+          <p>74000 Annecy, France</p>
+          <p>studio@atelier-leman.ch</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Atelier Léman SA — Architecture &amp; Interior Design</span>
-        <span>Geneva · Annecy · Thonon-les-Bains</span>
+        <span>© 2026 Atelier Léman SA · SIA / REG A Registered Practice</span>
+        <span>Built with WordPress, Bricks Builder &amp; Bricks Motion Studio (60 FPS GPU)</span>
       </div>
     </div>
   </footer>
-  <script src="../assets/js/motion-engine.js"></script>
-  <script src="assets/js/atelier.js"></script>
+
+  <script src="../assets/js/motion-engine.js" defer></script>
+  <script src="assets/js/atelier.js" defer></script>
 </body>
 </html>

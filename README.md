@@ -1,34 +1,44 @@
 # Bricks Motion Studio
 
-A GPU-composited spring-physics motion engine, custom Bricks Builder element suite, dynamic metric tag provider, and REST CSS preview compiler for WordPress 6.4+ and PHP 8.2+ — demonstrated through **Atelier Léman**, a 4-page Swiss editorial architecture & interior design commercial website.
+A GPU-composited spring-physics motion engine, custom Bricks Builder element suite, dynamic metric tag provider, and REST CSS preview compiler for WordPress 6.4+ and PHP 8.2+ — demonstrated through **Atelier Léman**, an ultra-modern **Dark Mode** 4-page Swiss architectural & interior design commercial website.
 
 I built this plugin to deliver agency-grade editorial motion in WordPress and Bricks Builder without jQuery, heavy animation bundles, or layout-thrashing CSS properties. Every animation strictly animates compositor-only properties (`transform` and `opacity`), honors `prefers-reduced-motion`, and compiles deterministic CSS tokens cached via WordPress transients.
 
 ---
 
-## Commercial Client Website Showcase — Atelier Léman
+## Commercial Client Website Showcase — Atelier Léman (Ultra-Modern Dark Mode)
 
-The `demo/` directory contains a complete 4-page commercial architecture studio website (**Atelier Léman — Geneva · Annecy · Thonon-les-Bains**) powered directly by `assets/js/motion-engine.js` (`editorial-spring` preset, GPU parallax framing, staggered scroll reveals, magnetic editorial links, and `FR / EN` switching).
+The `demo/` directory contains a complete 4-page commercial architecture studio website (**Atelier Léman — Genève · Annecy**) crafted in **Matte Obsidian Dark Mode** (`#0B0B0E` void, `#141419` / `#1B1B22` elevated charcoal cards, Warm Ivory `#F5F0E8` typography, and **Champagne Gold `#D8B26E` + Burnt Amber `#E07A3F`** accents), pairing **Syne** display typography with **Manrope** body copy and **IBM Plex Mono** technical specifications. It runs directly on `assets/js/motion-engine.js` (`editorial-spring` preset, GPU parallax framing, staggered scroll reveals, magnetic links, interactive Material & Lighting Moodboard, category filtering, and `EN / FR` switching).
 
-### 1. Home — Asymmetric Editorial Hero & Selected Works
-Warm alabaster & espresso Swiss editorial layout with pure typographic wordmark branding, parallax architectural hero, practice strip, featured 3-project grid, and studio manifesto.
+### 1. Home — Dark Editorial Hero
+![Atelier Léman — Home Hero](docs/screenshots/01-home-hero.png)
 
-![Atelier Léman — Home](docs/screenshots/01-home.png)
+### 2. Home — Asymmetric Architectural Bento Showcase
+![Atelier Léman — Asymmetric Bento Showcase](docs/screenshots/02-home-bento-showcase.png)
 
-### 2. Projects Archive — Filterable Architectural Gallery
-Interactive category filtering (`All · Residential · Hospitality · Cultural`) across an asymmetric 6-project gallery with location, typology, completion year, and surface area metadata.
+### 3. Home — Interactive Material & Lighting Moodboard
+![Atelier Léman — Material & Lighting Moodboard](docs/screenshots/03-home-materials-studio.png)
 
-![Atelier Léman — Projects Archive](docs/screenshots/02-projects.png)
+### 4. Home — 4-Stage SIA 102 Process Timeline & Dark Footer
+![Atelier Léman — Process Timeline & Footer](docs/screenshots/04-home-process-footer.png)
 
-### 3. Single Project Case Study — Villa Cologny
-Full-width architectural case study pairing editorial narrative with a structured technical specification table (Location, Typology, Surface Area, Materials, Minergie-P Eco, Bricks Custom Fields), interior photography diptych, and next-residence banner.
+### 5. Projects Archive — Filterable Architectural Works
+![Atelier Léman — Projects Archive](docs/screenshots/05-projects-archive.png)
 
-![Atelier Léman — Villa Cologny Case Study](docs/screenshots/03-project-detail.png)
+### 6. Projects Archive — Gallery Grid (Hospitality & Cultural)
+![Atelier Léman — Projects Gallery Grid](docs/screenshots/06-projects-gallery-grid.png)
 
-### 4. Studio & Contact — Practice, Offices, Press & Project Inquiry
-Studio philosophy, Geneva & Annecy office details, selected architectural press & recognition strip, and a clean editorial project inquiry form.
+### 7. Case Study — Villa Cologny Dark Hero
+![Atelier Léman — Villa Cologny Hero](docs/screenshots/07-case-study-hero.png)
 
-![Atelier Léman — Studio & Contact](docs/screenshots/04-studio-contact.png)
+### 8. Case Study — Interior Diptych & Technical Specification Matrix
+![Atelier Léman — Villa Cologny Specifications](docs/screenshots/08-case-study-specs-gallery.png)
+
+### 9. Studio — Practice Philosophy, Awards & Geneva / Annecy Offices
+![Atelier Léman — Studio Practice](docs/screenshots/09-studio-practice.png)
+
+### 10. Studio — Private Commission Brief & Contact
+![Atelier Léman — Commission Brief](docs/screenshots/10-studio-inquiry.png)
 
 ---
 
@@ -58,12 +68,12 @@ wp-bricks-motion-studio/
 │   ├── css/motion-studio.css                   # Compositor-safe design tokens & reduced-motion fallbacks
 │   └── js/motion-engine.js                     # Zero-jQuery ES6 spring solver, parallax, magnetic & FPS runtime
 ├── demo/
-│   ├── index.html                              # Atelier Léman — Home
+│   ├── index.html                              # Atelier Léman — Dark Mode Home, Bento, Moodboard & Process
 │   ├── projects.html                           # Atelier Léman — Filterable Projects Archive
-│   ├── project-detail.html                     # Atelier Léman — Villa Cologny Case Study
-│   ├── studio.html                             # Atelier Léman — Studio, Press & Project Inquiry
-│   └── assets/                                 # Editorial CSS, JS controller & local architectural photography
-├── docs/screenshots/                           # 4 verified 1440×900 HD screenshots (one per page)
+│   ├── project-detail.html                     # Atelier Léman — Villa Cologny Case Study & Spec Matrix
+│   ├── studio.html                             # Atelier Léman — Studio Practice, Awards & Commission Brief
+│   └── assets/                                 # Dark Mode CSS, JS controller & local architectural photography
+├── docs/screenshots/                           # 10 verified 1440×900 HD Dark Mode screenshots
 └── tests/
     ├── run-tests.php                           # PHP 8.2+ unit & integration test suite (34 assertions)
     └── motion-engine.test.mjs                  # Node ES6 unit tests for spring physics & timing math (6 suites)
