@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Works — Atelier Léman · Architecture & Interior Design</title>
+  <meta name="description" content="Archive of residential, hospitality, and cultural architecture across Geneva, Annecy, Thonon-les-Bains, and Megève." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/atelier.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Atelier Léman Home">
+        <span class="wordmark-primary">ATELIER LÉMAN</span>
+        <span class="wordmark-rule" aria-hidden="true"></span>
+        <span class="wordmark-city">GENÈVE</span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="projects.html" class="is-active" data-i18n-en="Projects" data-i18n-fr="Projets">Projects</a>
+          <a href="studio.html" class="" data-i18n-en="Studio" data-i18n-fr="Atelier">Studio</a>
+          <a href="index.html#expertise" data-i18n-en="Expertise" data-i18n-fr="Savoir-faire">Expertise</a>
+          <a href="studio.html#contact" data-i18n-en="Contact" data-i18n-fr="Contact">Contact</a>
+        </nav>
+        <div class="lang-switch" aria-label="Language Selector">
+          <button type="button" data-lang-btn="fr">FR</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="is-active" data-lang-btn="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <div class="page-intro-grid" data-bms-reveal>
+          <div>
+            <p class="eyebrow eyebrow-accent">Selected Works — 2019–2026</p>
+            <h1 class="page-title" data-i18n-en="Architectural Archive" data-i18n-fr="Archives Architecturales">Architectural Archive</h1>
+          </div>
+          <p class="page-intro-copy" data-i18n-en="Private residences, lakeside hospitality estates, and cultural pavilions commissioned across western Switzerland and Haute-Savoie." data-i18n-fr="Résidences privées, hôtels lémaniques et pavillons culturels réalisés en Suisse romande et en Haute-Savoie.">
+            Private residences, lakeside hospitality estates, and cultural pavilions commissioned across western Switzerland and Haute-Savoie.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar" role="region" aria-label="Filter projects by typology">
+          <div class="filter-buttons">
+            <button type="button" class="filter-btn is-active" data-filter="all">All (06)</button>
+            <button type="button" class="filter-btn" data-filter="residential">Residential (03)</button>
+            <button type="button" class="filter-btn" data-filter="hospitality">Hospitality (02)</button>
+            <button type="button" class="filter-btn" data-filter="cultural">Cultural (01)</button>
+          </div>
+          <span class="archive-count" id="archive-count">06 Projects</span>
+        </div>
+
+        <div class="archive-grid">
+          <article class="archive-item" data-category="residential" data-bms-reveal data-bms-stagger-index="0">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/villa-cologny.jpg" alt="Villa Cologny in Geneva" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Villa Cologny</h2>
+                <span class="project-specs">2026</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Cologny, Geneva · Residential</span>
+                <span>480 m²</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="archive-item" data-category="hospitality" data-bms-reveal data-bms-stagger-index="1">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/hotel-des-rives.jpg" alt="Hôtel des Rives in Annecy" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Hôtel des Rives</h2>
+                <span class="project-specs">2025</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Annecy · Hospitality</span>
+                <span>1,240 m²</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="archive-item" data-category="cultural" data-bms-reveal data-bms-stagger-index="2">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/pavillon-du-lac.jpg" alt="Pavillon du Lac in Thonon-les-Bains" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Pavillon du Lac</h2>
+                <span class="project-specs">2025</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Thonon-les-Bains · Cultural</span>
+                <span>620 m²</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="archive-item" data-category="residential" data-bms-reveal data-bms-stagger-index="3">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/maison-mont-blanc.jpg" alt="Maison Mont-Blanc in Megève" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Maison Mont-Blanc</h2>
+                <span class="project-specs">2024</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Megève · Residential</span>
+                <span>390 m²</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="archive-item" data-category="residential" data-bms-reveal data-bms-stagger-index="4">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/interior-salon.jpg" alt="Résidence des Vignes in Lavaux" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Résidence des Vignes</h2>
+                <span class="project-specs">2024</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Lavaux, Vaud · Residential</span>
+                <span>510 m²</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="archive-item" data-category="hospitality" data-bms-reveal data-bms-stagger-index="5">
+            <a href="project-detail.html" class="project-card">
+              <div class="project-media">
+                <img src="assets/img/interior-detail.jpg" alt="Auberge du Port in Yvoire" />
+              </div>
+              <div class="project-meta">
+                <h2 class="project-title">Auberge du Port</h2>
+                <span class="project-specs">2023</span>
+              </div>
+              <div class="archive-meta-sub">
+                <span>Yvoire · Hospitality</span>
+                <span>840 m²</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="wordmark">
+            <span class="wordmark-primary">ATELIER LÉMAN</span>
+            <span class="wordmark-rule" aria-hidden="true"></span>
+            <span class="wordmark-city">GENÈVE</span>
+          </a>
+          <p class="footer-note" data-i18n-en="Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps." data-i18n-fr="Architecture et architecture d’intérieur autour du lac Léman, d’Annecy et des Alpes franco-suisses.">
+            Architecture and interior architecture across Lake Geneva, Annecy, and the French-Swiss Alps.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Geneva</h4>
+          <ul>
+            <li>Rue du Rhône 42</li>
+            <li>1204 Genève, Switzerland</li>
+            <li>+41 22 518 04 20</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Annecy</h4>
+          <ul>
+            <li>14 Rue Royale</li>
+            <li>74000 Annecy, France</li>
+            <li>hello@atelier-leman.ch</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Selected Works</a></li>
+            <li><a href="project-detail.html">Villa Cologny</a></li>
+            <li><a href="studio.html">Studio &amp; Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Atelier Léman SA — Architecture &amp; Interior Design</span>
+        <span>Geneva · Annecy · Thonon-les-Bains</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/motion-engine.js"></script>
+  <script src="assets/js/atelier.js"></script>
+</body>
+</html>

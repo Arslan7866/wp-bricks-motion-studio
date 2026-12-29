@@ -1,27 +1,34 @@
 # Bricks Motion Studio
 
-A GPU-composited spring-physics motion engine, custom Bricks Builder element suite, dynamic metric tag provider, and REST CSS preview compiler for WordPress 6.4+ and PHP 8.2+.
+A GPU-composited spring-physics motion engine, custom Bricks Builder element suite, dynamic metric tag provider, and REST CSS preview compiler for WordPress 6.4+ and PHP 8.2+ — demonstrated through **Atelier Léman**, a 4-page Swiss editorial architecture & interior design commercial website.
 
 I built this plugin to deliver agency-grade editorial motion in WordPress and Bricks Builder without jQuery, heavy animation bundles, or layout-thrashing CSS properties. Every animation strictly animates compositor-only properties (`transform` and `opacity`), honors `prefers-reduced-motion`, and compiles deterministic CSS tokens cached via WordPress transients.
 
 ---
 
-## Visual Studio Showcase
+## Commercial Client Website Showcase — Atelier Léman
 
-### 1. Kinetic Hero, Live Spring Visualizer & Motion Choreographer
-Interactive above-the-fold studio featuring real-time Hooke's law curve plotting, compiled CSS token preview, preset switching, and live stiffness/damping sliders.
+The `demo/` directory contains a complete 4-page commercial architecture studio website (**Atelier Léman — Geneva · Annecy · Thonon-les-Bains**) powered directly by `assets/js/motion-engine.js` (`editorial-spring` preset, GPU parallax framing, staggered scroll reveals, magnetic editorial links, and `FR / EN` switching).
 
-![Kinetic Hero & Motion Choreographer](docs/screenshots/01-kinetic-hero-studio.png)
+### 1. Home — Asymmetric Editorial Hero & Selected Works
+Warm alabaster & espresso Swiss editorial layout with pure typographic wordmark branding, parallax architectural hero, practice strip, featured 3-project grid, and studio manifesto.
 
-### 2. Parallax Showcase Grid & Bricks Control Inspector
-Multi-layer GPU parallax showcase cards with pointer-tracked specular lighting alongside the live `ParallaxShowcaseGrid` control schema and `POST /wp-json/bms/v1/compile` REST preview output.
+![Atelier Léman — Home](docs/screenshots/01-home.png)
 
-![Parallax Showcase Grid & Bricks Inspector](docs/screenshots/02-parallax-showcase-cards.png)
+### 2. Projects Archive — Filterable Architectural Gallery
+Interactive category filtering (`All · Residential · Hospitality · Cultural`) across an asymmetric 6-project gallery with location, typology, completion year, and surface area metadata.
 
-### 3. Scroll-Reveal Timeline, Spring Pricing Matrix & Dynamic Tags
-IntersectionObserver stagger-queued architectural timeline, spring-sliding Monthly/Annual billing toggle with interpolated price transitions, and live Bricks dynamic metric tags.
+![Atelier Léman — Projects Archive](docs/screenshots/02-projects.png)
 
-![Scroll-Reveal Timeline & Interactive Pricing Matrix](docs/screenshots/03-timeline-pricing-controls.png)
+### 3. Single Project Case Study — Villa Cologny
+Full-width architectural case study pairing editorial narrative with a structured technical specification table (Location, Typology, Surface Area, Materials, Minergie-P Eco, Bricks Custom Fields), interior photography diptych, and next-residence banner.
+
+![Atelier Léman — Villa Cologny Case Study](docs/screenshots/03-project-detail.png)
+
+### 4. Studio & Contact — Practice, Offices, Press & Project Inquiry
+Studio philosophy, Geneva & Annecy office details, selected architectural press & recognition strip, and a clean editorial project inquiry form.
+
+![Atelier Léman — Studio & Contact](docs/screenshots/04-studio-contact.png)
 
 ---
 
@@ -51,7 +58,12 @@ wp-bricks-motion-studio/
 │   ├── css/motion-studio.css                   # Compositor-safe design tokens & reduced-motion fallbacks
 │   └── js/motion-engine.js                     # Zero-jQuery ES6 spring solver, parallax, magnetic & FPS runtime
 ├── demo/
-│   └── index.html                              # Interactive standalone agency showcase studio
+│   ├── index.html                              # Atelier Léman — Home
+│   ├── projects.html                           # Atelier Léman — Filterable Projects Archive
+│   ├── project-detail.html                     # Atelier Léman — Villa Cologny Case Study
+│   ├── studio.html                             # Atelier Léman — Studio, Press & Project Inquiry
+│   └── assets/                                 # Editorial CSS, JS controller & local architectural photography
+├── docs/screenshots/                           # 4 verified 1440×900 HD screenshots (one per page)
 └── tests/
     ├── run-tests.php                           # PHP 8.2+ unit & integration test suite (34 assertions)
     └── motion-engine.test.mjs                  # Node ES6 unit tests for spring physics & timing math (6 suites)
@@ -77,7 +89,7 @@ wp-bricks-motion-studio/
 2. Activate **Bricks Motion Studio** in **WP Admin → Plugins**.
 3. Open any page in **Bricks Builder** and insert elements from the **Motion Studio** category (`Kinetic Hero`, `Parallax Showcase Grid`, `Scroll-Reveal Timeline`, `Interactive Pricing Matrix`) or use the dynamic tags `{motion_preset_count}`, `{motion_gpu_budget}`, and `{motion_reduced_state}`.
 
-### Standalone Interactive Demo
+### Standalone Commercial Website Preview
 Serve the repository root locally and open `/demo/index.html`:
 
 ```bash
