@@ -1,0 +1,226 @@
+/**
+ * Bricks Motion Studio — GPU-Composited Design System & Motion Utilities
+ * Strictly animates compositor-only properties (transform, opacity).
+ */
+:root {
+  --bms-bg: #08090d;
+  --bms-bg-elevated: #10131b;
+  --bms-bg-card: rgba(18, 21, 30, 0.78);
+  --bms-border: rgba(245, 241, 232, 0.09);
+  --bms-border-strong: rgba(212, 176, 106, 0.34);
+  --bms-ivory: #f5f1e8;
+  --bms-muted: #9aa0ae;
+  --bms-gold: #d8b572;
+  --bms-gold-soft: rgba(216, 181, 114, 0.14);
+  --bms-emerald: #4fd1a5;
+  --bms-emerald-soft: rgba(79, 209, 165, 0.14);
+  --bms-indigo: #818cf8;
+
+  --bms-stiffness: 190;
+  --bms-damping: 24;
+  --bms-stagger: 75ms;
+  --bms-parallax-depth: 0.28;
+  --bms-parallax-y: 0px;
+  --bms-glow-x: 50%;
+  --bms-glow-y: 35%;
+
+  --bms-font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --bms-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --bms-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bms-bg);
+  color: var(--bms-ivory);
+  font-family: var(--bms-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 18% -10%, rgba(216, 181, 114, 0.11), transparent 60%),
+    radial-gradient(ellipse 65% 45% at 85% 12%, rgba(129, 140, 248, 0.09), transparent 55%),
+    var(--bms-bg);
+  color: var(--bms-ivory);
+  overflow-x: hidden;
+}
+
+/* Subtle architectural grid backdrop */
+.bms-grid-backdrop {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(to right, rgba(245, 241, 232, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 241, 232, 0.028) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 25%, #000 35%, transparent 100%);
+}
+
+/* Compositor-safe reveal target */
+[data-bms-reveal] {
+  will-change: transform, opacity;
+}
+
+/* GPU Parallax Layer Wrapper */
+.bms-parallax-wrap {
+  transform: translate3d(0, var(--bms-parallax-y, 0px), 0);
+  will-change: transform;
+}
+
+/* Pointer-Tracked Specular Card */
+.bms-specular-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  background: linear-gradient(165deg, rgba(22, 26, 37, 0.92), rgba(12, 14, 21, 0.94));
+  border: 1px solid var(--bms-border);
+  transition: border-color 240ms ease;
+}
+
+.bms-specular-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--bms-glow-x, 50%) var(--bms-glow-y, 30%),
+    rgba(216, 181, 114, 0.16),
+    rgba(129, 140, 248, 0.05) 45%,
+    transparent 70%
+  );
+  opacity: 0.85;
+  transition: opacity 240ms ease;
+}
+
+.bms-specular-card:hover {
+  border-color: var(--bms-border-strong);
+}
+
+/* Magnetic Button */
+.bms-btn-magnetic {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(216, 181, 114, 0.45);
+  background: linear-gradient(135deg, #e5c787 0%, #c89d54 100%);
+  color: #090a0d;
+  font-family: var(--bms-font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  will-change: transform;
+  box-shadow: 0 10px 30px rgba(216, 181, 114, 0.22);
+}
+
+.bms-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  border: 1px solid var(--bms-border);
+  background: rgba(245, 241, 232, 0.04);
+  color: var(--bms-ivory);
+  font-family: var(--bms-font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 200ms ease, background 200ms ease;
+}
+
+.bms-btn-ghost:hover {
+  border-color: var(--bms-border-strong);
+  background: rgba(216, 181, 114, 0.09);
+}
+
+/* Live GPU Telemetry Pill */
+.bms-telemetry-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: var(--bms-emerald-soft);
+  border: 1px solid rgba(79, 209, 165, 0.3);
+  color: var(--bms-emerald);
+  font-family: var(--bms-font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.bms-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bms-emerald);
+  box-shadow: 0 0 10px rgba(79, 209, 165, 0.9);
+}
+
+/* Spring-Sliding Billing Toggle */
+.bms-billing-toggle {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(245, 241, 232, 0.05);
+  border: 1px solid var(--bms-border);
+  min-width: 268px;
+}
+
+.bms-billing-pill {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: calc(50% - 4px);
+  height: calc(100% - 8px);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e5c787 0%, #c89d54 100%);
+  will-change: transform;
+  pointer-events: none;
+}
+
+.bms-billing-toggle button {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-family: var(--bms-font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--bms-muted);
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.bms-billing-toggle button.is-active {
+  color: #090a0d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bms-parallax-wrap {
+    transform: none !important;
+  }
+}

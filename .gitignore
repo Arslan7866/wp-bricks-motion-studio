@@ -1,0 +1,7 @@
+# Dependencies & caches
+/vendor/
+/node_modules/
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,23 @@
+{
+  "name": "arslan7866/wp-bricks-motion-studio",
+  "description": "GPU-composited spring-physics motion engine and interactive UI studio for WordPress & Bricks Builder.",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Arsalan Akram",
+      "email": "arslannakram786@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "BricksMotionStudio\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run-tests.php"
+  }
+}
